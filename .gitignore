@@ -1,0 +1,4 @@
+*.exe
+nexus_engine
+__pycache__/
+build/
