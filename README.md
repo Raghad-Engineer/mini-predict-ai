@@ -10,9 +10,9 @@ You need to run the server in your terminal first and keep that terminal window 
 
 On Windows PowerShell:
 
-```powershell
+powershell
 \(env:Path = "C:\msys64\ucrt64\bin;\)env:Path"; python server.py
-```
+
 
 While the server is still running, open `http://127.0.0.1:8080` in your browser.
 
@@ -24,7 +24,7 @@ While the server is still running, open `http://127.0.0.1:8080` in your browser.
 - 3. Prompt to predict & continue:
   - Prompt input: Starting words the model continues from (for example `saudi arabia`).
   - Temperature (shown at 0.45): Controls how predictable or random the next character choice is. Lower values (0.1 to 0.3) pick safer characters and can repeat text, middle values (0.4 to 0.8) balance readability and variety, and higher values (1.0+) add randomness.
-  - Epochs (shown at `110`): How many full passes the engine makes over the training text before generating output. Low values (20 to 60) finish fast but stay messy, medium values (150 to 350) work well for short tests, and very high values (600+) can copy the training text too closely.
+  - Epochs (shown at 110): How many full passes the engine makes over the training text before generating output. Low values (20 to 60) finish fast but stay messy, medium values (150 to 350) work well for short tests, and very high values (600+) can copy the training text too closely.
   - Predict & Generate button: Starts training on the active corpus and generates the continuation below.
 - 4. Top-5 next-character probability forecast: Lists the five most likely next characters and their probabilities alongside the output box at the bottom.
 
@@ -33,3 +33,5 @@ While the server is still running, open `http://127.0.0.1:8080` in your browser.
 ```json
 {"first_loss":3.3968,"final_loss":0.0449,"vocab_size":27,"surprisal":0.2554,"perplexity":1.2910,"completion":"orbital mechanics predicthwerede co","top_next":[{"token":"m","prob":1.0000},{"token":"e","prob":0.0000},{"token":"q","prob":0.0000},{"token":"c","prob":0.0000},{"token":"d","prob":0.0000}]}
 ```
+## This repository includes two screenshots: one showing a general search for Saudi Arabia loaded from Wikipedia into the training corpus, and one showing the prompt input box with the Predict & Generate button that runs the prediction.
+
