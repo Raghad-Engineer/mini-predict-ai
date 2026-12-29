@@ -16,17 +16,6 @@ On Windows PowerShell:
 
 While the server is still running, open `http://127.0.0.1:8080` in your browser.
 
-## Screenshots
-
-<figure align="center">
-  <img src="assets/wiki-search.png" alt="Fetching Saudi Arabia from Wikipedia into the training corpus" width="700">
-  <figcaption>General search for Saudi Arabia fetched from Wikipedia into the active training corpus.</figcaption>
-</figure>
-
-<figure align="center">
-  <img src="assets/predict-panel.png" alt="Prompt box, Temperature and Epochs sliders, and Predict & Generate button" width="700">
-  <figcaption>The prompt input box with the Predict & Generate button that runs the prediction.</figcaption>
-</figure>
 
 ## Controls You See When Opening the Page
 
@@ -34,8 +23,8 @@ While the server is still running, open `http://127.0.0.1:8080` in your browser.
 - 2. Active knowledge corpus (any domain text): Shows the loaded Wikipedia text or any custom text you paste for training.
 - 3. Prompt to predict & continue:
   - Prompt input: Starting words the model continues from (for example `saudi arabia`).
-  - Temperature (shown at `0.45`): Controls how predictable or random the next character choice is. Lower values (`0.1` to `0.3`) pick safer characters and can repeat text, middle values (`0.4` to `0.8`) balance readability and variety, and higher values (`1.0+`) add randomness.
-  - Epochs (shown at `110`): How many full passes the engine makes over the training text before generating output. Low values (`20` to `60`) finish fast but stay messy, medium values (`150` to `350`) work well for short tests, and very high values (`600+`) can copy the training text too closely.
+  - Temperature (shown at 0.45): Controls how predictable or random the next character choice is. Lower values (0.1 to 0.3) pick safer characters and can repeat text, middle values (0.4 to 0.8) balance readability and variety, and higher values (1.0+) add randomness.
+  - Epochs (shown at `110`): How many full passes the engine makes over the training text before generating output. Low values (20 to 60) finish fast but stay messy, medium values (150 to 350) work well for short tests, and very high values (600+) can copy the training text too closely.
   - Predict & Generate button: Starts training on the active corpus and generates the continuation below.
 - 4. Top-5 next-character probability forecast: Lists the five most likely next characters and their probabilities alongside the output box at the bottom.
 
